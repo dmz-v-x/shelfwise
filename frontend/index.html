@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Bookstore · ShelfWise</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Find your next great read</h1>
+      <p>Timeless classics, delivered by four microservices.</p>
+    </section>
+
+    <form id="filters" class="filters" role="search">
+      <input id="search" type="search" placeholder="Search title, author or description…" aria-label="Search books" />
+      <select id="genre" aria-label="Filter by genre">
+        <option value="">All genres</option>
+      </select>
+      <button type="submit" class="btn">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status"></p>
+    <section id="book-grid" class="book-grid" aria-live="polite"></section>
+    <nav id="pagination" class="pagination" aria-label="Pages"></nav>
+  </main>
+
+  <footer class="site-footer">ShelfWise · a DevOps portfolio project</footer>
+
+  <script type="module" src="js/pages/store.js"></script>
+</body>
+</html>

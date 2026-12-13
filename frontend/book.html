@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book · ShelfWise</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <p id="status" class="status" role="status">Loading…</p>
+    <section id="book" class="book-detail"></section>
+
+    <section class="panel">
+      <h2>Reviews</h2>
+      <div id="review-summary" class="muted"></div>
+      <div id="review-form"></div>
+      <div id="reviews" class="reviews"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Readers who liked this also liked</h2>
+      <div id="recommendations" class="book-grid small"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">ShelfWise · a DevOps portfolio project</footer>
+
+  <script type="module" src="js/pages/book.js"></script>
+</body>
+</html>

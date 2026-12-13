@@ -1,0 +1,28 @@
+# Secrets: only .env.example files are committed
+.env
+
+# Node.js
+node_modules/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Java / Maven
+target/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+command

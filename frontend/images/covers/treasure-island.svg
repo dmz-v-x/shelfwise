@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#0f4c5c"/><stop offset="1" stop-color="#05232b"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.58" r="0.45"><stop offset="0" stop-color="#d9a441" stop-opacity=".22"/><stop offset="1" stop-color="#d9a441" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#fff"/></pattern>
+</defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#grain)" opacity=".05"/>
+<rect width="400" height="600" fill="url(#glow)"/>
+<rect x="0" y="0" width="16" height="600" fill="#000" opacity=".22"/>
+<rect x="16" y="0" width="2" height="600" fill="#fff" opacity=".12"/>
+<rect x="32" y="26" width="344" height="548" fill="none" stroke="#d9a441" stroke-width="2" opacity=".7"/>
+<rect x="40" y="34" width="328" height="532" fill="none" stroke="#d9a441" stroke-width=".8" opacity=".5"/>
+<text x="200" y="123" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="bold" fill="#e5f6f8" text-anchor="middle" letter-spacing="0.5">Treasure Island</text>
+<g transform="translate(204 149)" fill="#d9a441"><rect x="-50" y="-0.75" width="38" height="1.5"/><rect x="12" y="-0.75" width="38" height="1.5"/><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/></g>
+<g transform="translate(204 352)"><circle r="80" fill="#021317" opacity=".5"/><ellipse rx="30" ry="80" fill="none" stroke="#e5f6f8" stroke-width="2.5"/><ellipse rx="58" ry="80" fill="none" stroke="#e5f6f8" stroke-width="2.5"/><line x1="0" y1="-80" x2="0" y2="80" stroke="#e5f6f8" stroke-width="2.5"/><line x1="-80" y1="0" x2="80" y2="0" stroke="#e5f6f8" stroke-width="2.5"/><line x1="-69" y1="-40" x2="69" y2="-40" stroke="#e5f6f8" stroke-width="2"/><line x1="-69" y1="40" x2="69" y2="40" stroke="#e5f6f8" stroke-width="2"/><circle r="80" fill="none" stroke="#d9a441" stroke-width="6"/><path d="M-105,40 C-110,-80 80,-130 108,-20" fill="none" stroke="#d9a441" stroke-width="3" stroke-dasharray="7 7"/><polygon points="108,-20 96,-36 116,-34" fill="#d9a441"/><circle cx="-105" cy="40" r="6" fill="#d9a441"/></g>
+<text x="204" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#d9a441" text-anchor="middle" letter-spacing="3">ROBERT LOUIS STEVENSON</text>
+<text x="204" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="9.5" fill="#e5f6f8" text-anchor="middle" letter-spacing="4" opacity=".55">SHELFWISE CLASSICS</text>
+</svg>

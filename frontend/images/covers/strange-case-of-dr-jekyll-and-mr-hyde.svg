@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#3a0d12"/><stop offset="1" stop-color="#120406"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.58" r="0.45"><stop offset="0" stop-color="#e0453a" stop-opacity=".22"/><stop offset="1" stop-color="#e0453a" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#fff"/></pattern>
+</defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#grain)" opacity=".05"/>
+<rect width="400" height="600" fill="url(#glow)"/>
+<rect x="0" y="0" width="16" height="600" fill="#000" opacity=".22"/>
+<rect x="16" y="0" width="2" height="600" fill="#fff" opacity=".12"/>
+<rect x="32" y="26" width="344" height="548" fill="none" stroke="#e0453a" stroke-width="2" opacity=".7"/>
+<rect x="40" y="34" width="328" height="532" fill="none" stroke="#e0453a" stroke-width=".8" opacity=".5"/>
+<text x="200" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f1e6c8" text-anchor="middle" letter-spacing="0.5">Strange Case of</text><text x="200" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f1e6c8" text-anchor="middle" letter-spacing="0.5">Dr Jekyll and Mr</text><text x="200" y="156" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f1e6c8" text-anchor="middle" letter-spacing="0.5">Hyde</text>
+<g transform="translate(204 182)" fill="#e0453a"><rect x="-50" y="-0.75" width="38" height="1.5"/><rect x="12" y="-0.75" width="38" height="1.5"/><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/></g>
+<g transform="translate(204 352)"><circle cx="0" cy="-20" r="82" fill="#f1e6c8"/><circle cx="-32" cy="-48" r="12" fill="#0a0203" opacity=".06"/><circle cx="34" cy="8" r="18" fill="#0a0203" opacity=".06"/><path d="M-163,100 L-163,62 L-104,62 L-104,50 L-94,50 L-94,62 L-66,62 L-66,30 L-58,18 L-50,30 L-50,62 L-22,62 L-22,6 L-10,-10 L2,6 L2,62 L28,62 L28,36 L37,24 L46,36 L46,62 L76,62 L76,52 L86,52 L86,62 L163,62 L163,100 Z" fill="#0a0203"/><rect x="-12" y="22" width="5" height="9" rx="2.5" fill="#e0453a"/><rect x="-60" y="40" width="5" height="9" rx="2.5" fill="#e0453a"/><rect x="34" y="44" width="5" height="9" rx="2.5" fill="#e0453a"/><rect x="-12" y="42" width="5" height="9" rx="2.5" fill="#e0453a"/><g transform="translate(18 -52) scale(1.35)" fill="#0a0203"><path d="M0,-8 C-8,-16 -20,-10 -30,-20 C-38,-8 -52,-10 -62,-4 C-50,0 -46,10 -40,16 C-32,8 -22,10 -14,16 C-10,6 -4,4 0,8 C4,4 10,6 14,16 C22,10 32,8 40,16 C46,10 50,0 62,-4 C52,-10 38,-8 30,-20 C20,-10 8,-16 0,-8 Z"/><path d="M-5,-9 L-6,-16 L-2,-10 Z M5,-9 L6,-16 L2,-10 Z"/></g><g transform="translate(-62 -88) scale(.45)" fill="#0a0203" opacity=".85"><path d="M0,-8 C-8,-16 -20,-10 -30,-20 C-38,-8 -52,-10 -62,-4 C-50,0 -46,10 -40,16 C-32,8 -22,10 -14,16 C-10,6 -4,4 0,8 C4,4 10,6 14,16 C22,10 32,8 40,16 C46,10 50,0 62,-4 C52,-10 38,-8 30,-20 C20,-10 8,-16 0,-8 Z"/></g></g>
+<text x="204" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#e0453a" text-anchor="middle" letter-spacing="3">ROBERT LOUIS STEVENSON</text>
+<text x="204" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="9.5" fill="#f1e6c8" text-anchor="middle" letter-spacing="4" opacity=".55">SHELFWISE CLASSICS</text>
+</svg>

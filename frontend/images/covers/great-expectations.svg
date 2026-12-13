@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#2e4a3a"/><stop offset="1" stop-color="#122019"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.58" r="0.45"><stop offset="0" stop-color="#e2c47a" stop-opacity=".22"/><stop offset="1" stop-color="#e2c47a" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#fff"/></pattern>
+</defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#grain)" opacity=".05"/>
+<rect width="400" height="600" fill="url(#glow)"/>
+<rect x="0" y="0" width="16" height="600" fill="#000" opacity=".22"/>
+<rect x="16" y="0" width="2" height="600" fill="#fff" opacity=".12"/>
+<rect x="32" y="26" width="344" height="548" fill="none" stroke="#e2c47a" stroke-width="2" opacity=".7"/>
+<rect x="40" y="34" width="328" height="532" fill="none" stroke="#e2c47a" stroke-width=".8" opacity=".5"/>
+<text x="200" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#f4efe0" text-anchor="middle" letter-spacing="0.5">Great</text><text x="200" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#f4efe0" text-anchor="middle" letter-spacing="0.5">Expectations</text>
+<g transform="translate(204 174)" fill="#e2c47a"><rect x="-50" y="-0.75" width="38" height="1.5"/><rect x="12" y="-0.75" width="38" height="1.5"/><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/></g>
+<g transform="translate(204 352)"><g><path d="M-60,70 C-20,20 30,-40 70,-90 C40,-30 10,20 -50,78 Z" fill="#f4efe0" opacity=".92"/><path d="M-60,70 L40,-60" stroke="#0a120d" stroke-width="2"/><rect x="-80" y="72" width="70" height="8" rx="2" fill="#e2c47a"/><circle cx="-30" cy="60" r="5" fill="#e2c47a"/></g></g>
+<text x="204" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#e2c47a" text-anchor="middle" letter-spacing="3">CHARLES DICKENS</text>
+<text x="204" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="9.5" fill="#f4efe0" text-anchor="middle" letter-spacing="4" opacity=".55">SHELFWISE CLASSICS</text>
+</svg>

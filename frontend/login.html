@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in · ShelfWise</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="container">
+    <section class="auth-box">
+      <div class="tabs" role="tablist">
+        <button id="tab-login" class="tab active" role="tab" aria-selected="true">Sign in</button>
+        <button id="tab-register" class="tab" role="tab" aria-selected="false">Create account</button>
+      </div>
+
+      <form id="login-form" class="form">
+        <label>Email <input name="email" type="email" autocomplete="email" required /></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required /></label>
+        <button type="submit" class="btn">Sign in</button>
+      </form>
+
+      <form id="register-form" class="form" hidden>
+        <label>Full name <input name="fullName" autocomplete="name" required maxlength="150" /></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required /></label>
+        <label>Password <input name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72" />
+          <small class="muted">At least 8 characters</small></label>
+        <button type="submit" class="btn">Create account</button>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">ShelfWise · a DevOps portfolio project</footer>
+
+  <script type="module" src="js/pages/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#8a3445"/><stop offset="1" stop-color="#4a1622"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.58" r="0.45"><stop offset="0" stop-color="#e8c27a" stop-opacity=".22"/><stop offset="1" stop-color="#e8c27a" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#fff"/></pattern>
+</defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#grain)" opacity=".05"/>
+<rect width="400" height="600" fill="url(#glow)"/>
+<rect x="0" y="0" width="16" height="600" fill="#000" opacity=".22"/>
+<rect x="16" y="0" width="2" height="600" fill="#fff" opacity=".12"/>
+<rect x="32" y="26" width="344" height="548" fill="none" stroke="#e8c27a" stroke-width="2" opacity=".7"/>
+<rect x="40" y="34" width="328" height="532" fill="none" stroke="#e8c27a" stroke-width=".8" opacity=".5"/>
+<text x="200" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#fbf1e4" text-anchor="middle" letter-spacing="0.5">Northanger Abbey</text>
+<g transform="translate(204 148)" fill="#e8c27a"><rect x="-50" y="-0.75" width="38" height="1.5"/><rect x="12" y="-0.75" width="38" height="1.5"/><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/></g>
+<g transform="translate(204 352)"><circle r="92" fill="none" stroke="#fbf1e4" stroke-width="1.5" stroke-dasharray="2 7"/><path d="M0,55 C-95,0 -70,-90 0,-45 C70,-90 95,0 0,55 Z" fill="#e8c27a"/><path d="M-30,-40 C-45,-35 -52,-15 -45,0" fill="none" stroke="#fbf1e4" stroke-width="5" stroke-linecap="round" opacity=".7"/><circle cx="-78" cy="-70" r="3.5" fill="#fbf1e4"/><circle cx="82" cy="-62" r="3.5" fill="#fbf1e4"/><circle cx="70" cy="70" r="3.5" fill="#fbf1e4"/><circle cx="-70" cy="72" r="3.5" fill="#fbf1e4"/></g>
+<text x="204" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#e8c27a" text-anchor="middle" letter-spacing="3">JANE AUSTEN</text>
+<text x="204" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="9.5" fill="#fbf1e4" text-anchor="middle" letter-spacing="4" opacity=".55">SHELFWISE CLASSICS</text>
+</svg>
