@@ -1,0 +1,15 @@
+# Who must review changes to which files.
+# The last matching line wins.
+
+# Default owner for everything
+*                         @dmz-v-x
+
+# Per-service owners (in a real team, each would be a different person or team)
+/services/catalog-service/  @dmz-v-x
+/services/user-service/     @dmz-v-x
+/services/order-service/    @dmz-v-x
+/services/review-service/   @dmz-v-x
+/database/                  @dmz-v-x
+
+# Pipelines and repo settings: changes here affect everyone
+/.github/                   @dmz-v-x
